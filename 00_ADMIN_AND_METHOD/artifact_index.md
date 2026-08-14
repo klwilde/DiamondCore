@@ -70,6 +70,7 @@ These files are fully copied, parsed, and verified in the workspace directories.
 | **`A-049`** | Designing Aionic Fifth-Wall Engine's Awakening | `Designing_Aionic_Fifth_Wall_Engine_Awakening.docx` / `Designing_Aionic_Fifth_Wall_Engine_Awakening.txt` | `09_ANALYSIS_AND_TRAJECTORY_MAPS/chat_logs/external_aios/` | **`V`** | Word / Text | External AIos transcript on Aionic engine architecture. |
 | **`A-050`** | Consent Model for Chat History | `Consent_Model_for_Chat_History.docx` / `Consent_Model_for_Chat_History.txt` | `09_ANALYSIS_AND_TRAJECTORY_MAPS/chat_logs/external_aios/` | **`V`** | Word / Text | External AIos agreement framework for history usage. |
 | **`A-051`** | Omnisyruct overview 190824 chatgpt 1st pass | `Omnisyruct_overview_190824_chatgpt_1st_pass.txt` | `09_ANALYSIS_AND_TRAJECTORY_MAPS/chat_logs/external_aios/` | **`V`** | Text | External AIos chatgpt 1st pass on Omnisyruct overview. |
+| **`A-064`** | Substack Auto-Publishing & Archive Automation Spec | `Substack_Auto_Publishing_Automation_Plain_Language_Spec.md` | `06_SYSTEMS_AND_PROJECT_ARCHITECTURE/` | **`I`** | Markdown | Plain-language build spec for the multi-AI publishing pipeline, three-layer backup structure (Google Drive / OneDrive / encrypted vault), archive ledger, tier/category tags, cross-posting, and the CareX chatbot response loop — written for direct Zapier/MCP ingestion. |
 
 ---
 
